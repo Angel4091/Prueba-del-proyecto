@@ -6,5 +6,7 @@ public class Usuario {
     protected String correo;
     protected String contraseña;
     protected List<Tarea> tareas;
+
+    protected String apellido;
 }
 
